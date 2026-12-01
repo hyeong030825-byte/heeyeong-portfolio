@@ -645,6 +645,95 @@ footer .thanks{font-family:var(--serif-lat);font-style:italic;font-size:1.2rem;c
 @media (prefers-reduced-motion: no-preference){ .devices .live-phone{animation:bob 6s ease-in-out infinite} }
 @media (max-width:980px){.feature-art .stats{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media (max-width:560px){.feature-art .stats{grid-template-columns:repeat(2,minmax(0,1fr))}.devices{grid-template-columns:minmax(0,1fr) 40%}.devices figcaption{grid-column:1 / -1;grid-row:3;padding-right:0}.devices .browser{margin-right:16%}.devices .phone.live-phone{margin-top:56px}}
+
+/* ── 밝게 다듬기 (2026.12) ── */
+:root{--muted:#4A4F47;--panel:#FBF5E4;--line:#DCDDD2;
+  --t-yellow:#FFF1C7;--t-red:#FFE4DC;--t-green:#DDF0E5;--t-pink:#FDE3EA}
+body{line-height:1.75}
+[data-view="study"]{--tint:var(--t-yellow);--acc:var(--green)}
+[data-view="activities"]{--tint:var(--t-red);--acc:var(--red)}
+[data-view="certs"]{--tint:var(--t-green);--acc:var(--green)}
+[data-view="programs"]{--tint:var(--t-yellow);--acc:var(--red)}
+[data-view="story"]{--tint:var(--t-pink);--acc:var(--red)}
+[data-view="vision"]{--tint:var(--t-green);--acc:var(--green)}
+.art-head{background:var(--tint);box-shadow:0 0 0 100vmax var(--tint);clip-path:inset(0 -100vmax);padding-block:52px 40px;align-items:center}
+.art-head .dk{color:#3B4039;font-size:1.12rem}
+.pg-no{display:flex;flex-direction:column;align-items:flex-end;line-height:.85;user-select:none}
+.pg-no span{font-family:var(--serif-lat);font-style:italic;font-weight:900;font-size:clamp(5rem,11vw,9.5rem);letter-spacing:-.05em;color:var(--acc);-webkit-text-stroke:2px var(--ink);text-shadow:6px 6px 0 #fff}
+.pg-no i{font-family:var(--vi);font-style:normal;font-weight:700;font-size:14px;letter-spacing:.1em;text-transform:uppercase;margin-top:10px;background:var(--ink);color:#fff;padding:3px 10px}
+@media (max-width:760px){.pg-no{display:none}.art-head{padding-block:36px 28px}}
+.section{margin-top:72px}
+.section > h3{font-size:1.85rem;letter-spacing:-.02em}
+.section > h3 small{font-size:13px}
+.sec-dk,.notes3 p,.minor p,.weekend p,.ip-txt p,.core p{color:#454A43}
+.sec-dk{font-size:1.02rem}
+.art-cap,.year-cap,.browser figcaption,.pic figcaption,.devices figcaption,.pull cite,.links-row .info,.job .hrs span,.ladder .crs,.stats dt,.m-stats dt,th,.sub,.vol-list .d,.cert span{font-size:14px}
+.notes3>div{background:#fff;border:2px solid var(--ink);border-top:6px solid var(--green)}
+.notes3>div.dip{border-top-color:var(--red)}
+.notes3 .when{background:none;border:0;padding:0}
+.minor article,.paths article,.job,.cert,.year,.chart-box,.volunteer,.weekend,.pic{box-shadow:6px 6px 0 rgba(18,20,17,.08)}
+.kind{background:var(--t-yellow)}
+.learned li,.weekend li{background:#fff}
+/* 표지 차례: 장마다 색 */
+.toc li:nth-child(1) a{background:var(--t-yellow)}
+.toc li:nth-child(2) a{background:var(--t-red)}
+.toc li:nth-child(3) a{background:var(--t-green)}
+.toc li:nth-child(4) a{background:var(--t-yellow)}
+.toc li:nth-child(5) a{background:var(--t-pink)}
+.toc li:nth-child(6) a{background:var(--t-green)}
+.toc{gap:14px;margin-top:22px}
+.toc li{border:2px solid var(--ink)!important;transition:transform .2s,box-shadow .2s}
+.toc li:hover{transform:translate(-3px,-3px);box-shadow:6px 6px 0 var(--ink)}
+.toc a:hover{background:#fff}
+.toc span.d{color:#3B4039}
+.coverlines i,.deck{color:#454A43}
+/* 나의 스토리 */
+.ch-cap{font-size:14px;color:var(--muted);margin:0 0 10px}
+.chapters{background:#fff}
+.chapters button{padding-top:12px}
+.gp{order:-1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:96px;width:100%;margin-bottom:10px;border-bottom:2px solid var(--ink)}
+.gp em{font-style:normal;font-family:var(--vi);font-weight:700;font-size:14px;margin-bottom:4px}
+.gp i{display:block;width:46%;max-width:46px;height:calc(var(--g) * 62px + 6px);background:var(--green-2);border:2px solid var(--ink);border-bottom:0}
+.gp.now i{background:repeating-linear-gradient(45deg,var(--yellow) 0 6px,#fff 6px 12px)}
+.gp.now em{font-family:var(--sans);font-weight:600;font-size:12px}
+.chapters li:nth-child(3) .gp i{background:var(--red)}
+.chapters button[aria-selected="true"] .gp i{background:var(--ink)}
+body{margin:0}
+.chapters button[aria-selected="true"] .gp.now i{background:repeating-linear-gradient(45deg,var(--ink) 0 6px,#fff 6px 12px)}
+.chapters .no{font-size:14px}
+.chapter{margin-top:8px;background:#fff;border:2px solid var(--ink);padding:32px;box-shadow:8px 8px 0 var(--t-pink)}
+.chapter .txt p{color:#2A2E29}
+.chapter[data-panel="3"] aside{background:var(--red);box-shadow:8px 8px 0 var(--yellow)}
+.chapter[data-panel="5"] aside,.chapter[data-panel="6"] aside{background:var(--green-2)}
+.ch-nav{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:20px}
+.ch-nav button{font:inherit;font-weight:600;font-size:15px;min-height:44px;padding:8px 20px;border:2px solid var(--ink);border-radius:999px;background:var(--yellow);color:var(--ink);cursor:pointer;box-shadow:3px 3px 0 var(--ink)}
+.ch-nav button:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--ink)}
+.ch-nav span{font-family:var(--vi);font-weight:700;color:var(--muted)}
+.core{border-top:0;gap:16px}
+.core div{border:2px solid var(--ink)!important;padding:22px;background:var(--t-yellow)}
+.core div:nth-child(2){background:var(--t-green)}
+.core div:nth-child(3){background:var(--t-pink)}
+.core div:nth-child(4){background:var(--t-red)}
+@media (max-width:760px){.chapter{padding:22px 18px}.gp{height:80px}.gp i{height:calc(var(--g) * 48px + 6px)}}
+/* 목표와 비전 */
+.road{gap:20px}
+.stop{background:#fff;border:2px solid var(--ink);padding:0 22px 24px;margin-top:46px;box-shadow:6px 6px 0 rgba(18,20,17,.08)}
+.stop .pin{margin-top:-46px}
+.stop.s1{background:#FFFBEE}.stop.s2{background:#FFF6F3}.stop.s3{background:#F4FBF7}
+.road::before{top:0;left:46px;right:46px}
+.stop li{font-size:15.5px}
+.ready{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.ready article{border:2px solid var(--ink);padding:22px;display:flex;flex-direction:column;gap:8px;background:#fff;box-shadow:6px 6px 0 rgba(18,20,17,.08)}
+.ready .r1{border-top:8px solid var(--red)}.ready .r2{border-top:8px solid var(--yellow)}.ready .r3{border-top:8px solid var(--green-2)}
+.r-job{font-size:13px;font-weight:700;color:var(--red);letter-spacing:.02em}
+.ready b{font-family:var(--serif-kr);font-weight:900;font-size:1.2rem;line-height:1.4}
+.ready p{color:#454A43;font-size:15px}
+.ready a{margin-top:auto;font-weight:600;font-size:14px;text-decoration:none}
+.closing{margin-top:72px;background:var(--yellow);border:2px solid var(--ink);padding:clamp(32px,5vw,56px);text-align:center;box-shadow:10px 10px 0 var(--green)}
+.closing p{font-family:var(--serif-kr);font-weight:900;font-size:clamp(1.5rem,3.4vw,2.5rem);line-height:1.35;letter-spacing:-.02em}
+.closing p em{font-style:normal;color:var(--green)}
+.closing .vi{display:block;margin-top:14px;font-size:15px;font-weight:500;color:#3B4039}
+@media (max-width:760px){.ready{grid-template-columns:1fr}.road::before{top:46px}.stop{margin-top:0;padding:18px}.stop .pin{margin-top:0}}
 </style>
 
 <!-- 성조 곡선과 아이콘 -->
@@ -798,7 +887,7 @@ footer .thanks{font-family:var(--serif-lat);font-style:italic;font-size:1.2rem;c
     <div class="wrap">
       <header class="art-head">
         <div><div class="dept-tag"><b>DATA</b><span>01 · Học tập</span></div><h2>다섯 학기의<br><em>높낮이</em></h2><p class="dk">신청 86학점 중 84학점 취득, 누적 평점 3.96. 2025년 1학기에 한 번 내려갔다가 두 학기 연속으로 올라 4.50 만점에 닿았습니다.</p></div>
-        <div class="big-ico"><svg class="ico" viewBox="0 0 48 48"><use href="#i-chart"/></svg></div>
+        <div class="pg-no" aria-hidden="true"><span>01</span><i>Học tập</i></div>
       </header>
 
       <div class="section rv">
@@ -918,7 +1007,7 @@ footer .thanks{font-family:var(--serif-lat);font-style:italic;font-size:1.2rem;c
     <div class="wrap">
       <header class="art-head">
         <div><div class="dept-tag"><b>WORK</b><span>02 · Hoạt động</span></div><h2>쉬지 않은<br><em>2026년</em></h2><p class="dk">평일에는 공부와 근로, 주말에는 예식장. 3월부터 12월까지 진로개발센터, 골드썬 채용·인사총무팀, 도서관에서 차례로 일했고, 입학한 2024년 3월부터는 매주 토·일 예식장에서 아르바이트를 하고 있습니다. 인턴십에서는 업무 보고서를 베트남어로 썼고, 교내근로만 약 560시간입니다.</p></div>
-        <div class="big-ico"><svg class="ico" viewBox="0 0 48 48"><use href="#i-work"/></svg></div>
+        <div class="pg-no" aria-hidden="true"><span>02</span><i>Hoạt động</i></div>
       </header>
 
       <div class="section rv">
@@ -994,7 +1083,7 @@ footer .thanks{font-family:var(--serif-lat);font-style:italic;font-size:1.2rem;c
     <div class="wrap">
       <header class="art-head">
         <div><div class="dept-tag"><b>LANGUAGE</b><span>03 · Ngoại ngữ &amp; Chứng chỉ</span></div><h2>이수한 것,<br><em>준비 중인 것</em></h2><p class="dk">다문화가정에서 자라 한국어와 베트남어를 모두 원어민 수준으로 사용합니다. 전공에서는 B1 말하기·듣기를 A+로 이수했고 지금 B2 과목을 듣고 있으며, 영어는 College English Speaking B2까지 이수했습니다. 아직 공인 어학 자격은 없어서, 대사관 취업을 목표로 베트남어 공인 자격 만점에 도전합니다.</p></div>
-        <div class="big-ico"><svg class="ico" viewBox="0 0 48 48"><use href="#i-lang"/></svg></div>
+        <div class="pg-no" aria-hidden="true"><span>03</span><i>Ngoại ngữ</i></div>
       </header>
       <div class="bilingual rv"><div class="bl-lv">원어민</div><div><b>한국어 · 베트남어 이중언어</b><span>다문화가정에서 자라 두 언어를 모두 원어민 수준으로 사용합니다.</span></div></div>
       <div class="section rv"><h3>이수·취득</h3>
@@ -1019,7 +1108,7 @@ footer .thanks{font-family:var(--serif-lat);font-style:italic;font-size:1.2rem;c
     <div class="wrap">
       <header class="art-head">
         <div><div class="dept-tag"><b>FEATURE</b><span>04 · Chương trình</span></div><h2>베트남 여행<br><em>스마트 가이드</em></h2><p class="dk">2026-2 커리어블라썸 · 도전 유형 글로벌. 베트남 여행자가 현지에서 바로 꺼내 쓰는 웹 가이드와 인스타그램 @viet_nam.guide를 10주 동안 만들었습니다.</p></div>
-        <div class="big-ico"><svg class="ico" viewBox="0 0 48 48"><use href="#i-phone"/></svg></div>
+        <div class="pg-no" aria-hidden="true"><span>04</span><i>Chương trình</i></div>
       </header>
 
       <figure class="devices">
@@ -1084,17 +1173,18 @@ footer .thanks{font-family:var(--serif-lat);font-style:italic;font-size:1.2rem;c
     <div class="wrap">
       <header class="art-head">
         <div><div class="dept-tag"><b>STORY</b><span>05 · Câu chuyện</span></div><h2>오르내리며<br><em>자란 3년</em></h2><p class="dk">입학부터 지금까지, 학기마다 한 장씩 여섯 장으로 나눈 이야기입니다. 장을 누르면 그 내용이 열립니다.</p></div>
-        <div class="big-ico"><svg class="ico" viewBox="0 0 48 48"><use href="#i-book"/></svg></div>
+        <div class="pg-no" aria-hidden="true"><span>05</span><i>Câu chuyện</i></div>
       </header>
 
       <div class="section">
+        <p class="ch-cap">막대 높이는 그 학기 평점이에요. 장을 눌러 읽어 보세요.</p>
         <ol class="chapters" role="tablist" aria-label="스토리 장">
-          <li><button type="button" role="tab" data-ch="1" aria-selected="true"><span class="no">01</span><span class="nm">출발</span><span class="syl">Khởi đầu</span><small>2024-1</small></button></li>
-          <li><button type="button" role="tab" data-ch="2" aria-selected="false"><span class="no">02</span><span class="nm">적응</span><span class="syl">Thích nghi</span><small>2024-2</small></button></li>
-          <li><button type="button" role="tab" data-ch="3" aria-selected="false"><span class="no">03</span><span class="nm">흔들림</span><span class="syl">Chao đảo</span><small>2025-1</small></button></li>
-          <li><button type="button" role="tab" data-ch="4" aria-selected="false"><span class="no">04</span><span class="nm">회복</span><span class="syl">Hồi phục</span><small>2025-2</small></button></li>
-          <li><button type="button" role="tab" data-ch="5" aria-selected="false"><span class="no">05</span><span class="nm">확장</span><span class="syl">Mở rộng</span><small>2026-1</small></button></li>
-          <li><button type="button" role="tab" data-ch="6" aria-selected="false"><span class="no">06</span><span class="nm">방향</span><span class="syl">Định hướng</span><small>2026 여름~</small></button></li>
+          <li><button type="button" role="tab" data-ch="1" aria-selected="true"><span class="gp" style="--g:0.45"><em>3.68</em><i></i></span><span class="no">01</span><span class="nm">출발</span><span class="syl">Khởi đầu</span><small>2024-1</small></button></li>
+          <li><button type="button" role="tab" data-ch="2" aria-selected="false"><span class="gp" style="--g:0.83"><em>4.25</em><i></i></span><span class="no">02</span><span class="nm">적응</span><span class="syl">Thích nghi</span><small>2024-2</small></button></li>
+          <li><button type="button" role="tab" data-ch="3" aria-selected="false"><span class="gp" style="--g:0.21"><em>3.32</em><i></i></span><span class="no">03</span><span class="nm">흔들림</span><span class="syl">Chao đảo</span><small>2025-1</small></button></li>
+          <li><button type="button" role="tab" data-ch="4" aria-selected="false"><span class="gp" style="--g:0.72"><em>4.08</em><i></i></span><span class="no">04</span><span class="nm">회복</span><span class="syl">Hồi phục</span><small>2025-2</small></button></li>
+          <li><button type="button" role="tab" data-ch="5" aria-selected="false"><span class="gp" style="--g:1"><em>4.50</em><i></i></span><span class="no">05</span><span class="nm">확장</span><span class="syl">Mở rộng</span><small>2026-1</small></button></li>
+          <li><button type="button" role="tab" data-ch="6" aria-selected="false"><span class="gp now" style="--g:.6"><em>진행 중</em><i></i></span><span class="no">06</span><span class="nm">방향</span><span class="syl">Định hướng</span><small>2026 여름~</small></button></li>
         </ol>
 
         <article class="chapter" role="tabpanel" data-panel="1">
@@ -1121,6 +1211,7 @@ footer .thanks{font-family:var(--serif-lat);font-style:italic;font-size:1.2rem;c
           <div class="txt"><div class="when">6장 · 2026년 여름방학 ~ 2학기</div><h3>방향: 현장에서 일을 배우다</h3><p class="lede">2026년 6월 21일부터 8월 21일까지 두 달 동안 베트남의 인쇄·포장 기업 골드썬(Goldsun) 채용·인사총무팀에서 인턴으로 일하고 수료했습니다. 부서 이름부터 업무 보고서까지 모두 베트남어인 곳에서, 신입사원이 입사할 때 필요한 서류와 수습 절차를 준비하고 인사 서류를 작성했습니다. 매주 하루하루 한 일을 베트남어 주간 보고서(Báo cáo tuần)로 정리해 담당자에게 제출했습니다.</p><p>2학기에는 커리어블라썸에서 ‘베트남 여행 스마트 가이드’를 만들었습니다. 3년 동안 배운 베트남어를 처음으로 다른 사람이 실제로 쓰는 결과물로 바꿔 본 경험입니다. 일주일 동안 753회 방문이 기록되었고, 10개국 이상에서 사이트에 접속했습니다.</p><p>11월 5일에는 부산 센텀에서 열린 영사관 수산물 행사에 통역으로 참여했습니다. 대사관에서 일하고 싶다는 목표를 처음으로 현장에서 확인한 경험이었습니다.</p><p>사람을 뽑는 쪽에 서 보니, 채용팀이 지원자에게서 어떤 역량을 보는지 알 수 있었습니다. 이력서를 어떻게 작성해야 하는지도 가까이에서 배웠습니다. 지원자일 때는 보이지 않던 것들이었습니다.</p><p>이 배움은 대사관 취업을 준비하는 지금 가장 쓸모 있는 경험이 되었습니다. 내 경험을 어떤 역량으로 정리하고 어떻게 보여 줘야 하는지 알게 됐고, 이 포트폴리오도 그 배움을 바탕으로 만들었습니다.</p></div>
           <aside><span class="tn">6장</span><span class="big">방향</span><span class="vi-word">Định hướng</span><p>골드썬 인턴십과 베트남 여행 스마트 가이드 제작.</p><span class="gpa">인턴 288시간 · 블라썸 프로젝트</span></aside>
         </article>
+        <div class="ch-nav"><button type="button" data-step="-1">← 이전 장</button><span id="ch-pos">1 / 6</span><button type="button" data-step="1">다음 장 →</button></div>
       </div>
 
       <div class="section rv">
@@ -1140,7 +1231,7 @@ footer .thanks{font-family:var(--serif-lat);font-style:italic;font-size:1.2rem;c
     <div class="wrap">
       <header class="art-head">
         <div><div class="dept-tag"><b>NEXT</b><span>06 · Tầm nhìn</span></div><h2>다음 호 예고:<br><em>대사관으로 가는 길</em></h2><p class="dk">하노이에 있는 주베트남 대한민국 대사관에서 베트남어로 두 나라 사이의 일을 돕는 것이 목표입니다. 졸업 전, 졸업 직후, 그리고 그 너머로 나눴습니다.</p></div>
-        <div class="big-ico"><svg class="ico" viewBox="0 0 48 48"><use href="#i-embassy"/></svg></div>
+        <div class="pg-no" aria-hidden="true"><span>06</span><i>Tầm nhìn</i></div>
       </header>
       <div class="section rv">
         <div class="road">
@@ -1148,6 +1239,21 @@ footer .thanks{font-family:var(--serif-lat);font-style:italic;font-size:1.2rem;c
           <div class="stop s2"><div class="pin"><svg class="ico" viewBox="0 0 48 48"><use href="#i-embassy"/></svg></div><div class="when">중기 · 졸업 후</div><h3>주베트남 대한민국 대사관 취업</h3><ul><li>베트남 하노이에 있는 대한민국 대사관에서 근무</li><li>영사·민원 업무: 베트남에 사는 한국인과 한국을 찾는 베트남인의 민원을 베트남어로 돕기</li><li>한–베 통번역과 행정 실무, 두 나라의 비자·체류 제도에 대한 전문성 쌓기</li><li>진로개발센터에서 민원 전화를 받고, 골드썬에서 입사 서류를 다룬 경험에서 이어지는 일</li></ul></div>
           <div class="stop s3"><div class="pin"><svg class="ico" viewBox="0 0 48 48"><use href="#i-bridge"/></svg></div><div class="when">장기 · 10년 후</div><h3>한국과 베트남을 잇는 사업가</h3><ul><li>10년 뒤, 멋있는 사업가가 되기</li><li>대사관에서 쌓은 두 나라에 대한 이해를 바탕으로 한국과 베트남을 잇는 일을 하기</li></ul></div>
         </div>
+      </div>
+    
+      <div class="section rv">
+        <h3>대사관 일에 이미 닿아 있는 경험 <small>Đã bắt đầu</small></h3>
+        <p class="sec-dk">목표는 멀리 있지만, 그 일의 조각은 이미 해 봤습니다. 대사관에서 하는 일과 지금까지의 경험을 나란히 놓았습니다.</p>
+        <div class="ready">
+          <article class="r1"><span class="r-job">영사 업무 · 통역</span><b>영사관 수산물 행사 한–베 통역</b><p>2026.11.05 부산 센텀. 교실에서 배운 베트남어로 실제 행사 현장의 대화를 이었습니다.</p><a href="#activities">활동 보기 →</a></article>
+          <article class="r2"><span class="r-job">민원 응대</span><b>진로개발센터 민원 전화 응대</b><p>2026.03–06 교내근로 약 260시간. 상대의 요청을 정확히 듣고 안내하는 법을 익혔습니다.</p><a href="#activities">활동 보기 →</a></article>
+          <article class="r3"><span class="r-job">행정 실무 · 베트남어 문서</span><b>골드썬 채용·인사총무팀 인턴</b><p>2026.06–08 베트남 현지 288시간. 입사 서류를 준비하고 매주 베트남어 업무 보고서를 썼습니다.</p><a href="#activities">활동 보기 →</a></article>
+        </div>
+      </div>
+
+      <div class="closing rv">
+        <p>두 언어 사이에서 자란 사람이,<br><em>두 나라 사이의 일을 돕는 사람</em>으로.</p>
+        <span class="vi">Từ hai ngôn ngữ, đến hai đất nước.</span>
       </div>
     </div>
   </section>
@@ -1229,6 +1335,12 @@ footer .thanks{font-family:var(--serif-lat);font-style:italic;font-size:1.2rem;c
   tabs.forEach(function(t){t.addEventListener('click',function(){
     tabs.forEach(function(x){x.setAttribute('aria-selected', x===t?'true':'false')});
     panels.forEach(function(p){p.hidden=p.dataset.panel!==t.dataset.ch});
+    var pos=document.getElementById('ch-pos'); if(pos) pos.textContent=t.dataset.ch+' / '+tabs.length;
+  })});
+  document.querySelectorAll('[data-step]').forEach(function(b){b.addEventListener('click',function(){
+    var cur=0; tabs.forEach(function(x,i){if(x.getAttribute('aria-selected')==='true') cur=i});
+    var n=Math.max(0,Math.min(tabs.length-1,cur+(+b.dataset.step))); tabs[n].click();
+    try{document.querySelector('.chapters').scrollIntoView({block:'start',behavior:'smooth'})}catch(e){}
   })});
 
   document.getElementById('copy').addEventListener('click', function(){
