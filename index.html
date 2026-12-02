@@ -886,6 +886,7 @@ body{margin:0}
 .ip-thumb{width:100%;height:100%;object-fit:cover;border-left:2px solid var(--ink);display:block}
 .ip-more{font-weight:600;font-size:14px;text-decoration:none;margin-top:4px}
 @media (max-width:560px){.expo-card{grid-template-columns:1fr}.ip-thumb{border-left:0;border-top:2px solid var(--ink);height:220px;object-position:center 30%}}
+@media (min-width:1000px){.certs.prep{grid-template-columns:repeat(4,minmax(0,1fr))}.certs.prep .lv{font-size:clamp(2.2rem,3.4vw,3rem)}}
 </style>
 
 <!-- 성조 곡선과 아이콘 -->
@@ -1026,7 +1027,7 @@ body{margin:0}
       <ol class="toc">
         <li><a href="#study"><div class="top"><span class="no">01</span><svg class="ico" viewBox="0 0 48 48"><use href="#i-chart"/></svg></div><span class="vi">Học tập</span><b>교과</b><span class="d">다섯 학기의 높낮이, A1부터 다시 다진 베트남어</span></a></li>
         <li><a href="#activities"><div class="top"><span class="no">02</span><svg class="ico" viewBox="0 0 48 48"><use href="#i-work"/></svg></div><span class="vi">Hoạt động</span><b>활동</b><span class="d">진로개발센터·도서관 근로, 골드썬 인턴십, 봉사 28시간</span></a></li>
-        <li><a href="#certs"><div class="top"><span class="no">03</span><svg class="ico" viewBox="0 0 48 48"><use href="#i-lang"/></svg></div><span class="vi">Ngoại ngữ &amp; Chứng chỉ</span><b>어학·자격증</b><span class="d">베트남어 B1 이수, FLEX·비즈니스 베트남어·ITT 통번역 준비</span></a></li>
+        <li><a href="#certs"><div class="top"><span class="no">03</span><svg class="ico" viewBox="0 0 48 48"><use href="#i-lang"/></svg></div><span class="vi">Ngoại ngữ &amp; Chứng chỉ</span><b>어학·자격증</b><span class="d">베트남어 B1 이수, FLEX·ITT 통번역·관광통역안내사 등 준비</span></a></li>
         <li><a href="#programs"><div class="top"><span class="no">04</span><svg class="ico" viewBox="0 0 48 48"><use href="#i-phone"/></svg></div><span class="vi">Chương trình</span><b>프로그램</b><span class="d">베트남 여행 스마트 가이드, 후배사랑멘토링 팀장</span></a></li>
         <li><a href="#story"><div class="top"><span class="no">05</span><svg class="ico" viewBox="0 0 48 48"><use href="#i-book"/></svg></div><span class="vi">Câu chuyện</span><b>나의 스토리</b><span class="d">오르내리며 자란 3년, 여섯 장의 이야기</span></a></li>
         <li><a href="#vision"><div class="top"><span class="no">06</span><svg class="ico" viewBox="0 0 48 48"><use href="#i-embassy"/></svg></div><span class="vi">Tầm nhìn</span><b>목표와 비전</b><span class="d">다음 호 예고: 대사관으로 가는 길</span></a></li>
@@ -1274,10 +1275,13 @@ body{margin:0}
         </div>
       </div>
       <div class="section rv"><h3>준비 중</h3>
-        <div class="certs">
+        <div class="certs prep">
           <div class="cert goal"><svg class="ico corner" viewBox="0 0 48 48"><use href="#i-cert"/></svg><div class="lv">FLEX</div><b>FLEX 베트남어</b><span>목표 만점 · 2027년 응시 예정</span></div>
           <div class="cert goal"><svg class="ico corner" viewBox="0 0 48 48"><use href="#i-cert"/></svg><div class="lv">BIZ</div><b>비즈니스 베트남어</b><span>목표 만점 · 2027년 응시 예정</span></div>
           <div class="cert goal"><svg class="ico corner" viewBox="0 0 48 48"><use href="#i-lang"/></svg><div class="lv">ITT</div><b>ITT 베트남어 통번역</b><span>목표 비즈니스 2급 · 응시 준비 중</span></div>
+          <div class="cert goal"><svg class="ico corner" viewBox="0 0 48 48"><use href="#i-embassy"/></svg><div class="lv">관광</div><b>관광통역안내사 (베트남어)</b><span>국가자격 · FLEX 성적으로 외국어 대체 · 준비 중</span></div>
+          <div class="cert goal"><svg class="ico corner" viewBox="0 0 48 48"><use href="#i-lang"/></svg><div class="lv">EN</div><b>영어 공인 성적</b><span>토익·오픽 등 · 응시 준비 중</span></div>
+          <div class="cert goal"><svg class="ico corner" viewBox="0 0 48 48"><use href="#i-chart"/></svg><div class="lv">PC</div><b>컴퓨터활용능력</b><span>한글·엑셀·파워포인트 실무 증명 · 응시 준비 중</span></div>
           <div class="cert goal"><svg class="ico corner" viewBox="0 0 48 48"><use href="#i-book"/></svg><div class="lv">B2</div><b>베트남어읽기쓰기 B2</b><span>2026-2 수강 중</span></div>
         </div>
       </div>
@@ -1466,7 +1470,7 @@ body{margin:0}
       </header>
       <div class="section rv">
         <div class="road">
-          <div class="stop s1"><div class="pin"><svg class="ico" viewBox="0 0 48 48"><use href="#i-cert"/></svg></div><div class="when">단기 · 졸업 전</div><h3>베트남어 실력 증명하기</h3><ul><li class="done">평점 4.0 이상 회복 (2026-1 4.50)</li><li>마이크로전공 글로벌다문화전공 이수 (2026-2 시작)</li><li>2027년 FLEX 베트남어 만점 도전</li><li>2027년 비즈니스 베트남어 만점 도전</li><li>ITT 베트남어 통번역 비즈니스 2급 취득</li><li class="done">영사관 수산물 행사 한–베 통역 (2026.11.05)</li></ul></div>
+          <div class="stop s1"><div class="pin"><svg class="ico" viewBox="0 0 48 48"><use href="#i-cert"/></svg></div><div class="when">단기 · 졸업 전</div><h3>베트남어 실력 증명하기</h3><ul><li class="done">평점 4.0 이상 회복 (2026-1 4.50)</li><li>마이크로전공 글로벌다문화전공 이수 (2026-2 시작)</li><li>2027년 FLEX 베트남어 만점 도전</li><li>2027년 비즈니스 베트남어 만점 도전</li><li>ITT 베트남어 통번역 비즈니스 2급 취득</li><li>관광통역안내사(베트남어) 취득</li><li>영어 공인 성적 · 컴퓨터활용능력 갖추기</li><li class="done">영사관 수산물 행사 한–베 통역 (2026.11.05)</li></ul></div>
           <div class="stop s2"><div class="pin"><svg class="ico" viewBox="0 0 48 48"><use href="#i-embassy"/></svg></div><div class="when">중기 · 졸업 후</div><h3>주베트남 대한민국 대사관 취업</h3><ul><li>베트남 하노이에 있는 대한민국 대사관에서 근무</li><li>영사·민원 업무: 베트남에 사는 한국인과 한국을 찾는 베트남인의 민원을 베트남어로 돕기</li><li>한–베 통번역과 행정 실무, 두 나라의 비자·체류 제도에 대한 전문성 쌓기</li><li>진로개발센터에서 민원 전화를 받고, 골드썬에서 입사 서류를 다룬 경험에서 이어지는 일</li></ul></div>
           <div class="stop s3"><div class="pin"><svg class="ico" viewBox="0 0 48 48"><use href="#i-bridge"/></svg></div><div class="when">장기 · 10년 후</div><h3>한국과 베트남을 잇는 사업가</h3><ul><li>10년 뒤, 멋있는 사업가가 되기</li><li>대사관에서 쌓은 두 나라에 대한 이해를 바탕으로 한국과 베트남을 잇는 일을 하기</li></ul></div>
         </div>
